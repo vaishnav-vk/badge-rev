@@ -1,0 +1,12 @@
+<h1>login</h1>
+<form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+    <label >username</label>
+    <input type="text"
+    formControlName="username"
+    placeholder="enter username">
+    <label >password</label>
+    <input type="password"
+    formControlName="password"
+    placeholder="enter password">
+    <button type="submit">login</button>
+</form>
